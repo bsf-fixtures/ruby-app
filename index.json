@@ -1,6 +1,6 @@
 {
   "schema": "index/1",
-  "updated_at": "2026-12-17T13:53:41.589Z",
+  "updated_at": "2026-12-18T13:30:16.033Z",
   "factory": {
     "runner": "0.1.0 source",
     "harness": "claude-code"
